@@ -5,7 +5,7 @@ Name: UniBitX
 
 Algorithm: CryptoNote
 
-Block time: 30 second target block time - made by and for miners.
+Block time: 30 second target
 
 Decimal places: Ten decimal places
 
